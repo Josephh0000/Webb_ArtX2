@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ARTX — Parches y Creaciones | Personalización de otro nivel</title>
+<meta name="description" content="ARTX. Playeras, gorras y mochilas deportivas personalizadas con acabado de alto impacto. Pedidos a la medida y eventos en el Estado de México." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="icon" href="assets/logo.png" />
+<link rel="stylesheet" href="styles-tech.css" />
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="ARTX inicio">
+      <img src="assets/logo.png" alt="Logo ARTX" />
+      <span><b>ARTX</b><span>Parches y Creaciones</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#productos">Productos</a>
+      <a href="#personalizar">Personaliza</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="#personalizar">Probar diseño</a>
+      <a class="btn btn-primary" href="https://wa.me/525613028934?text=%C2%A1Hola%20ARTX!%20Quiero%20cotizar%20un%20pedido%20personalizado." target="_blank" rel="noopener">Pedir ahora</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy reveal">
+        <span class="hero-badge"><i></i> Estudio creativo · Edo. de México</span>
+        <h1>
+          <span class="line">Personalización</span>
+          <span class="line">de <span class="grad-text">otro nivel.</span></span>
+        </h1>
+        <p class="hero-sub">Playeras, gorras y mochilas deportivas con acabado de alto impacto. Diseña, visualízalo al instante y nosotros lo volvemos real.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#personalizar">Probar el personalizador</a>
+          <a class="btn btn-ghost" href="#productos">Ver productos</a>
+        </div>
+        <div class="hero-spec">
+          <div class="chip"><b class="g1">100%</b><small>A tu medida</small></div>
+          <div class="chip"><b class="g2">3</b><small>Productos</small></div>
+          <div class="chip"><b class="g3">Eventos</b><small>Vamos a ti</small></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-frame">
+          <image-slot id="tech-hero" class="hero-slot" shape="rounded" radius="18" placeholder="Arrastra aquí tu foto 3D principal"></image-slot>
+        </div>
+        <div class="hero-logo-badge"><img src="assets/logo.png" alt="ARTX" /></div>
+        <div class="hero-tag"><i></i> render en vivo</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>PLAYERAS&nbsp;&nbsp;✦&nbsp;&nbsp;GORRAS&nbsp;&nbsp;✦&nbsp;&nbsp;MOCHILAS DEPORTIVAS&nbsp;&nbsp;✦&nbsp;&nbsp;PARCHES BORDADOS&nbsp;&nbsp;✦&nbsp;&nbsp;EVENTOS&nbsp;&nbsp;✦&nbsp;&nbsp;PEDIDOS A LA MEDIDA&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+      <span>PLAYERAS&nbsp;&nbsp;✦&nbsp;&nbsp;GORRAS&nbsp;&nbsp;✦&nbsp;&nbsp;MOCHILAS DEPORTIVAS&nbsp;&nbsp;✦&nbsp;&nbsp;PARCHES BORDADOS&nbsp;&nbsp;✦&nbsp;&nbsp;EVENTOS&nbsp;&nbsp;✦&nbsp;&nbsp;PEDIDOS A LA MEDIDA&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRODUCTOS ===================== -->
+<section class="section" id="productos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Catálogo</span>
+      <h2>Tres lienzos. Cero <span class="grad-text">límites.</span></h2>
+      <p>Cada artículo se personaliza con tu logo, nombre o ilustración. Arrastra tus fotos a cada espacio para verlo brutal.</p>
+    </div>
+
+    <div class="prod-grid">
+      <article class="prod-card glass reveal">
+        <image-slot id="tech-prod-1" class="prod-slot" shape="rounded" radius="16" placeholder="Foto playera"></image-slot>
+        <div class="prod-body">
+          <div class="prod-kicker">01 — Apparel</div>
+          <h3>Playeras</h3>
+          <p>Algodón premium. Estampado DTF / vinil a todo color, nítido y resistente.</p>
+          <div class="prod-tags"><span class="tag">DTF</span><span class="tag">Vinil</span><span class="tag">Niños y adultos</span></div>
+          <div class="prod-foot"><span class="price"><small>desde</small> <b>$180</b></span><a href="#personalizar">Probar →</a></div>
+        </div>
+      </article>
+
+      <article class="prod-card glass reveal">
+        <image-slot id="tech-prod-2" class="prod-slot" shape="rounded" radius="16" placeholder="Foto gorra"></image-slot>
+        <div class="prod-body">
+          <div class="prod-kicker">02 — Headwear</div>
+          <h3>Gorras</h3>
+          <p>Bordado o estampado en el frente. Para equipos, marcas y eventos.</p>
+          <div class="prod-tags"><span class="tag">Bordado</span><span class="tag">Snapback</span><span class="tag">Ajustable</span></div>
+          <div class="prod-foot"><span class="price"><small>desde</small> <b>$160</b></span><a href="#personalizar">Probar →</a></div>
+        </div>
+      </article>
+
+      <article class="prod-card glass reveal">
+        <image-slot id="tech-prod-3" class="prod-slot" shape="rounded" radius="16" placeholder="Foto mochila"></image-slot>
+        <div class="prod-body">
+          <div class="prod-kicker">03 — Gear</div>
+          <h3>Mochilas deportivas</h3>
+          <p>De tirantes (cinch), ligeras y resistentes. Gym, escuela y kits de evento.</p>
+          <div class="prod-tags"><span class="tag">Tirantes</span><span class="tag">Logo grande</span><span class="tag">Resistente</span></div>
+          <div class="prod-foot"><span class="price"><small>desde</small> <b>$140</b></span><a href="#personalizar">Probar →</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PERSONALIZADOR ===================== -->
+<section class="section" id="personalizar">
+  <div class="wrap">
+    <div class="section-head reveal" style="max-width:760px;margin-left:auto;margin-right:auto;text-align:center;">
+      <span class="eyebrow" style="justify-content:center;">Personalizador en vivo</span>
+      <h2>Diséñalo y míralo <span class="grad-text">renderizar.</span></h2>
+      <p>Escoge artículo, color y diseño. Lo verás aplicado al instante. <strong>Es solo una demostración</strong> para imaginar tu pedido — nosotros lo hacemos realidad.</p>
+    </div>
+
+    <div class="cz-wrap reveal">
+      <!-- ESCENARIO -->
+      <div class="cz-stage">
+        <span class="live"><i></i> Render en vivo</span>
+        <div class="cz-canvas">
+          <!-- PLAYERA -->
+          <svg class="cz-product active" id="p-shirt" viewBox="0 0 420 420" data-print="160,150,100,128">
+            <path class="garment" d="M170 60 C156 64 146 70 140 78 L78 116 C72 124 80 156 100 166 C120 174 138 152 148 144 L138 372 L282 372 L272 144 C282 152 300 174 320 166 C340 156 348 124 342 116 L280 78 C274 70 264 64 250 60 C240 80 226 90 210 90 C194 90 180 80 170 60 Z" fill="#ffffff" stroke="#D9D3E6" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M170 60 C182 80 196 90 210 90 C224 90 238 80 250 60" fill="none" stroke="rgba(0,0,0,.14)" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M148 144 L138 372" fill="none" stroke="rgba(0,0,0,.05)" stroke-width="2"/>
+            <path d="M272 144 L282 372" fill="none" stroke="rgba(0,0,0,.05)" stroke-width="2"/>
+            <clipPath id="clip-shirt"><rect x="160" y="150" width="100" height="128" rx="6"/></clipPath>
+            <g class="art" clip-path="url(#clip-shirt)"></g>
+          </svg>
+          <!-- GORRA -->
+          <svg class="cz-product" id="p-cap" viewBox="0 0 420 420" data-print="158,150,104,66">
+            <path class="garment" d="M118 226 C118 120 302 120 302 226 Z" fill="#ffffff" stroke="#D9D3E6" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M100 228 Q210 306 320 228 Q210 252 100 228 Z" fill="#ffffff" stroke="#D9D3E6" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M100 228 Q210 252 320 228" fill="none" stroke="rgba(0,0,0,.08)" stroke-width="2"/>
+            <path d="M210 130 C170 150 150 195 150 226 M210 130 C250 150 270 195 270 226" fill="none" stroke="rgba(0,0,0,.06)" stroke-width="2"/>
+            <circle cx="210" cy="128" r="7" fill="#ffffff" stroke="#D9D3E6" stroke-width="2.5"/>
+            <clipPath id="clip-cap"><rect x="158" y="150" width="104" height="66" rx="6"/></clipPath>
+            <g class="art" clip-path="url(#clip-cap)"></g>
+          </svg>
+          <!-- MOCHILA -->
+          <svg class="cz-product" id="p-bag" viewBox="0 0 420 420" data-print="158,190,104,120">
+            <path d="M158 132 C126 214 126 322 150 362 M262 132 C294 214 294 322 270 362" fill="none" stroke="rgba(0,0,0,.22)" stroke-width="4" stroke-linecap="round"/>
+            <path class="garment" d="M122 152 Q122 134 142 128 Q210 112 278 128 Q298 134 298 152 L298 322 Q298 368 210 374 Q122 368 122 322 Z" fill="#ffffff" stroke="#D9D3E6" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M138 134 Q210 116 282 134 L282 154 Q210 138 138 154 Z" fill="rgba(0,0,0,.08)"/>
+            <circle cx="152" cy="356" r="6" fill="rgba(0,0,0,.18)"/>
+            <circle cx="268" cy="356" r="6" fill="rgba(0,0,0,.18)"/>
+            <clipPath id="clip-bag"><rect x="158" y="190" width="104" height="120" rx="8"/></clipPath>
+            <g class="art" clip-path="url(#clip-bag)"></g>
+          </svg>
+        </div>
+        <p class="cz-hint">mockup ilustrativo · el acabado real puede variar</p>
+      </div>
+
+      <!-- PANEL -->
+      <div class="cz-panel">
+        <div class="cz-card">
+          <div class="lbl"><span class="num">1</span> Elige el artículo</div>
+          <div class="seg" id="segProduct">
+            <button class="on" data-product="shirt">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M9 4 6.5 5.5 3 8.5l2 3 2-1.2L6.5 20h11l-.5-9.7 2 1.2 2-3L17.5 5.5 15 4c-.7 1.6-1.7 2.5-3 2.5S9.7 5.6 9 4Z"/></svg>
+              Playera
+            </button>
+            <button data-product="cap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 14a8 8 0 0 1 16 0Z"/><path d="M3 14.5c5.5 4 12.5 4 18 0-5.5-1.6-12.5-1.6-18 0Z"/></svg>
+              Gorra
+            </button>
+            <button data-product="bag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M8 6q-1 0-1 1v12q0 3 5 3t5-3V7q0-1-1-1"/><path d="M9 5q3-1 6 0"/><path d="M9 6c-2 5-2 11 0 15M15 6c2 5 2 11 0 15"/></svg>
+              Mochila
+            </button>
+          </div>
+        </div>
+
+        <div class="cz-card">
+          <div class="lbl"><span class="num">2</span> Color del artículo</div>
+          <div class="swatches" id="swColors"></div>
+        </div>
+
+        <div class="cz-card">
+          <div class="lbl"><span class="num">3</span> Elige el diseño</div>
+          <div class="designs" id="designOpts">
+            <button class="design-opt on" data-design="logo">
+              <span class="thumb"><img src="assets/logo.png" alt="Logo ARTX" /></span>
+              Logo ARTX
+            </button>
+            <button class="design-opt" data-design="text">
+              <span class="thumb txt">Aa</span>
+              Tu texto
+            </button>
+          </div>
+          <div class="cz-text-row" id="textRow">
+            <input type="text" id="customText" maxlength="14" placeholder="Escribe un nombre o frase…" value="ARTX" />
+            <div class="cz-text-colors" id="textColors"><small>color:</small></div>
+          </div>
+        </div>
+
+        <div class="cz-actions">
+          <a class="btn btn-wa" id="czWhats" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6 2 .8 2.7.9 3.7.8.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .9.9-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+            Pedir esta combinación
+          </a>
+          <p class="cz-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            Demostración visual · el pedido se confirma por mensaje
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EVENTOS ===================== -->
+<section class="section" id="eventos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Eventos especiales</span>
+      <h2>El color llega a tu <span class="grad-text">celebración.</span></h2>
+      <p>Asistimos a tu evento con productos personalizados al momento. Arrastra fotos de tus eventos para mostrarlos.</p>
+    </div>
+
+    <div class="events-grid">
+      <div class="event-card reveal">
+        <image-slot id="tech-ev-1" class="ev-slot" shape="rounded" radius="26" placeholder="Foto de cumpleaños"></image-slot>
+        <div class="ev-over">
+          <span class="ev-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7s0-5 3.5-5c2 0 2 3 .5 4-1.5 1-4 1-4 1ZM12 7s0-5-3.5-5c-2 0-2 3-.5 4 1.5 1 4 1 4 1Z"/></svg></span>
+          <h3>Cumpleaños</h3>
+          <p>Playeras y mochilas temáticas para festejados e invitados.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <image-slot id="tech-ev-2" class="ev-slot" shape="rounded" radius="26" placeholder="Foto de graduación"></image-slot>
+        <div class="ev-over">
+          <span class="ev-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></span>
+          <h3>Graduaciones</h3>
+          <p>Recuerdos de generación con nombres y el logo del grupo.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <image-slot id="tech-ev-3" class="ev-slot" shape="rounded" radius="26" placeholder="Foto de reunión"></image-slot>
+        <div class="ev-over">
+          <span class="ev-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg></span>
+          <h3>Reuniones</h3>
+          <p>Equipos, familias y empresas con identidad propia.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <image-slot id="tech-ev-4" class="ev-slot" shape="rounded" radius="26" placeholder="Foto de evento"></image-slot>
+        <div class="ev-over">
+          <span class="ev-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2.4 7.4H22l-6 4.5 2.3 7.1-6.3-4.6L5.7 21 8 13.9 2 9.4h7.6z"/></svg></span>
+          <h3>Y mucho más</h3>
+          <p>Bautizos, despedidas, torneos y eventos de marca.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="events-cta glass reveal">
+      <div>
+        <h3>¿Tienes un evento en puerta?</h3>
+        <p>Cuéntanos fecha y temática. Te armamos una propuesta a la medida.</p>
+      </div>
+      <a class="btn btn-primary" href="https://wa.me/525613028934?text=%C2%A1Hola%20ARTX!%20Quiero%20cotizar%20productos%20para%20un%20evento." target="_blank" rel="noopener">Cotizar mi evento</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALERÍA ===================== -->
+<section class="section" id="galeria">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Galería</span>
+      <h2>Trabajos que <span class="grad-text">impactan.</span></h2>
+      <p>Arrastra tus mejores fotos a cada espacio. Se quedan guardadas y se ven brutales en mosaico.</p>
+    </div>
+    <div class="gallery reveal">
+      <div class="gal-item tall"><span class="gal-num">01</span><image-slot id="tech-gal-1" class="gal-slot" shape="rounded" radius="18" placeholder="Foto"></image-slot></div>
+      <div class="gal-item"><span class="gal-num">02</span><image-slot id="tech-gal-2" class="gal-slot" shape="rounded" radius="18" placeholder="Foto"></image-slot></div>
+      <div class="gal-item"><span class="gal-num">03</span><image-slot id="tech-gal-3" class="gal-slot" shape="rounded" radius="18" placeholder="Foto"></image-slot></div>
+      <div class="gal-item wide"><span class="gal-num">04</span><image-slot id="tech-gal-4" class="gal-slot" shape="rounded" radius="18" placeholder="Foto"></image-slot></div>
+      <div class="gal-item"><span class="gal-num">05</span><image-slot id="tech-gal-5" class="gal-slot" shape="rounded" radius="18" placeholder="Foto"></image-slot></div>
+      <div class="gal-item"><span class="gal-num">06</span><image-slot id="tech-gal-6" class="gal-slot" shape="rounded" radius="18" placeholder="Foto"></image-slot></div>
+      <div class="gal-item"><span class="gal-num">07</span><image-slot id="tech-gal-7" class="gal-slot" shape="rounded" radius="18" placeholder="Foto"></image-slot></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESO ===================== -->
+<section class="section" id="proceso">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Cómo pedir</span>
+      <h2>De la idea a tus manos en <span class="grad-text">4 pasos.</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step glass reveal"><div class="n">01</div><h3>Imagina</h3><p>Prueba tu diseño en el personalizador o cuéntanos tu idea.</p></div>
+      <div class="step glass reveal"><div class="n">02</div><h3>Cotiza</h3><p>Escríbenos por WhatsApp o Instagram con cantidad y fecha.</p></div>
+      <div class="step glass reveal"><div class="n">03</div><h3>Aprobamos</h3><p>Te enviamos una muestra digital para tu visto bueno.</p></div>
+      <div class="step glass reveal"><div class="n">04</div><h3>¡Listo!</h3><p>Producimos y entregamos, o llegamos a tu evento.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACTO ===================== -->
+<section class="section" id="contacto">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-copy reveal">
+        <span class="eyebrow">Contacto</span>
+        <h2>Hagamos algo <span class="grad-text">increíble.</span></h2>
+        <p>Estamos en el Estado de México y vamos a tu evento. Escríbenos y te asesoramos al momento.</p>
+        <ul class="contact-points">
+          <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg></span> Pedidos a la medida, sin complicaciones</li>
+          <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg></span> Muestra digital antes de producir</li>
+          <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg></span> Asistencia a eventos en el Edo. de México</li>
+        </ul>
+      </div>
+
+      <div class="contact-card glass reveal">
+        <h3>Escríbenos hoy</h3>
+        <p>Respondemos rápido por estos medios:</p>
+        <div class="contact-methods">
+          <a class="cm" href="https://wa.me/525613028934?text=%C2%A1Hola%20ARTX!%20Quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener">
+            <span class="ico ico-wa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6 2 .8 2.7.9 3.7.8.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .9.9-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span>
+            <span><b>WhatsApp</b><small>56 1302 8934 · toca para escribir</small></span>
+          </a>
+          <a class="cm" href="https://www.instagram.com/artxperience__" target="_blank" rel="noopener">
+            <span class="ico ico-ig"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span>
+            <span><b>Instagram</b><small>@artxperience__</small></span>
+          </a>
+          <a class="cm" href="tel:+525613028934">
+            <span class="ico ico-tel"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <span><b>Teléfono</b><small>56 1302 8934</small></span>
+          </a>
+          <div class="cm" style="cursor:default">
+            <span class="ico ico-loc"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span><b>Ubicación</b><small>Estado de México · vamos a tu evento</small></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <img src="assets/logo.png" alt="ARTX" />
+          <div>
+            <b style="font-family:'Space Grotesk';font-weight:600;font-size:1.3rem;letter-spacing:.04em;">ARTX</b>
+            <div style="font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-2);">Parches y Creaciones</div>
+          </div>
+        </div>
+        <p>Playeras, gorras y mochilas deportivas personalizadas. Pedidos a la medida y asistencia a eventos especiales en el Estado de México.</p>
+      </div>
+      <div>
+        <h4>Explora</h4>
+        <ul>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#personalizar">Personalizador</a></li>
+          <li><a href="#eventos">Eventos</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#proceso">Cómo pedir</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/525613028934" target="_blank" rel="noopener">WhatsApp · 56 1302 8934</a></li>
+          <li><a href="https://www.instagram.com/artxperience__" target="_blank" rel="noopener">@artxperience__</a></li>
+          <li><a href="tel:+525613028934">Tel. 56 1302 8934</a></li>
+          <li><a href="#contacto">Estado de México</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> ARTX — Parches y Creaciones</span>
+      <div class="foot-social">
+        <a href="https://www.instagram.com/artxperience__" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="https://wa.me/525613028934" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6 2 .8 2.7.9 3.7.8.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .9.9-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+        <a href="tel:+525613028934" aria-label="Teléfono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="image-slot.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
